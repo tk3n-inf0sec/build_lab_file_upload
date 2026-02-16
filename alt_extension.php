@@ -8,7 +8,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         die("No PHP!");
     }
 
-    move_uploaded_file($_FILES['file']['tmp_name'], "uploads/" . $filename);
+    move_uploaded_file($_FILES['file']['tmp_name'], "uploads/alt_extension/" . $filename);
 
     echo "Uploaded: <a href='uploads/$filename'>$filename</a>";
 }

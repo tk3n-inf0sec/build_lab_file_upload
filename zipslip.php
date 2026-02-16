@@ -1,5 +1,5 @@
 <?php
-$upload_dir = __DIR__ . "/uploads/";
+$upload_dir = __DIR__ . "/uploads/zipslip/";
 
 if (!file_exists($upload_dir)) {
     mkdir($upload_dir, 0755, true);
